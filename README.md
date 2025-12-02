@@ -1,6 +1,7 @@
 # wit-android-ble5-example_new
 
-
+## Where do the sources come from ?
+This is a fork of the Android Java project from [WITMOTION WitBluetooth_BWT901BLE5](https://github.com/WITMOTION/WitBluetooth_BWT901BLE5_0)
 
 ## Getting started
 
